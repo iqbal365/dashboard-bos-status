@@ -1,14 +1,14 @@
 {
   "catatan": "Data dari catatan Muse, bukan live dari web clipper. Tap video live untuk buka link. Minta Muse cek untuk update.",
-  "updated": "20 Des 2026 19.09 WIB",
+  "updated": "21 Des 2026 19.13 WIB",
   "webs": [
     {
       "nama": "Wefluence",
       "rate": "Morinaga Rp5.000/1K views, deadline 31 Des 2026",
       "total": 8,
-      "live": 6,
-      "pending": 13,
-      "belum": 2,
+      "live": 7,
+      "pending": 15,
+      "belum": 1,
       "campaigns": [
         {
           "nama": "Clip Film Hari Ibu Episode 1 (Morinaga)",
@@ -36,6 +36,10 @@
             {
               "teks": "✅ Klip 2 LIVE TikTok — submit Wefluence Diproses",
               "link": "https://www.tiktok.com/@muhamadiqbal562/video/7719874356683312405"
+            },
+            {
+              "teks": "✅ Klip 2 LIVE Facebook Potongan Viral Film — FB ditolak submit Wefluence",
+              "link": "https://www.facebook.com/reel/2765069713925442"
             },
             {
               "teks": "✅ Klip 3 LIVE YouTube — submit Wefluence Diproses",
@@ -70,8 +74,12 @@
               "link": "https://www.tiktok.com/@muhamadiqbal562/video/7721355376062467348"
             },
             {
-              "teks": "🗓️ Klip 6 — jadwal 21 Des 19.00 YT+TikTok",
-              "jadwal": "2026-12-21"
+              "teks": "✅ Klip 6 LIVE YouTube — submit Wefluence Diproses",
+              "link": "https://youtube.com/shorts/XzoZmHfLVU8"
+            },
+            {
+              "teks": "✅ Klip 6 LIVE TikTok — submit Wefluence Diproses",
+              "link": "https://www.tiktok.com/@stickmandunia/video/7721728400284536071"
             },
             {
               "teks": "🗓️ Klip 7 — jadwal 22 Des 19.00 YT+TikTok (puncak Hari Ibu)",
