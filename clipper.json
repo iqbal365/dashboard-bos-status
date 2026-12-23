@@ -1,6 +1,6 @@
 {
   "catatan": "Data dari catatan Muse, bukan live dari web clipper. Tap video live untuk buka link. Minta Muse cek untuk update.",
-  "updated": "23 Des 2026 22.36 WIB",
+  "updated": "23 Des 2026 23.05 WIB",
   "webs": [
     {
       "nama": "Wefluence",
@@ -88,6 +88,23 @@
             {
               "teks": "✅ Klip 7 LIVE YouTube — submit Wefluence Diproses (23 Des)",
               "link": "https://youtube.com/shorts/C8d_hwAwp54"
+            }
+          ]
+        },
+        {
+          "nama": "Clip panjang Morinaga 2:48 — upload saja, tidak submit Wefluence (>30 detik)",
+          "items": [
+            {
+              "teks": "✅ Clip panjang LIVE YouTube Potongan Viral",
+              "link": "https://youtube.com/shorts/IXAlNSROstQ"
+            },
+            {
+              "teks": "✅ Clip panjang LIVE TikTok @daftarpopulerid",
+              "link": "https://www.tiktok.com/@daftarpopulerid/video/7722530752633539860"
+            },
+            {
+              "teks": "✅ Clip panjang LIVE Facebook Potongan Viral Film",
+              "link": "https://www.facebook.com/reel/2399504637557282"
             }
           ]
         }
