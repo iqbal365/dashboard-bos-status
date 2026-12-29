@@ -1,6 +1,6 @@
 {
   "catatan": "Data dari catatan Muse, bukan live dari web clipper. Tap video live untuk buka link. Minta Muse cek untuk update.",
-  "updated": "23 Des 2026 23.05 WIB",
+  "updated": "29 Des 2026 16.10 WIB",
   "webs": [
     {
       "nama": "Wefluence",
@@ -116,7 +116,7 @@
       "total": 19,
       "live": 11,
       "pending": 0,
-      "belum": 9,
+      "belum": 4,
       "campaigns": [
         {
           "nama": "Bebliss x Lily Kenzie — Rp2.000/1K (9 klip)",
@@ -151,7 +151,7 @@
           ]
         },
         {
-          "nama": "Quantum Springbed x Ade Rai — Rp7.000/1K IG+TikTok (10 klip)",
+          "nama": "Quantum Springbed x Ade Rai — campaign ENDED, file video lokal dihapus 29 Des",
           "items": [
             {
               "teks": "✅ Klip 1 LIVE Instagram — belum submit (baru 1 view saat dicek)",
@@ -174,7 +174,7 @@
               "link": "https://www.instagram.com/reel/Dg8kA53oPP1/"
             },
             {
-              "teks": "⏸️ Klip 6-10 — belum upload, ditahan (aturan IG Bos)"
+              "teks": "🗑️ Klip 6-10 tidak diupload, file video lokal Quantum dihapus (campaign ended)"
             }
           ]
         }
