@@ -1,1 +1,8 @@
-{"saldo": 0.0187, "pending_tugas": 0, "pending_nominal": 0, "selesai_tugas": 679, "ditolak_tugas": 35, "updated": "23 Des 2026 10.56 WIB"}
+{
+  "ditolak_tugas": 35,
+  "pending_nominal": 0,
+  "pending_tugas": 0,
+  "saldo": 0.0281,
+  "selesai_tugas": 679,
+  "updated": "29 Des 2026 21.22 WIB"
+}
